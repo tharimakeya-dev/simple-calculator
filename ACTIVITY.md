@@ -51,3 +51,4 @@ If the user has **not** pushed code to any repo that day, a new entry is automat
 | 2026-12-01 | 13:40 | 💻 Practical Code | Deep Clone Utility with Circular Reference Handling | [extra-7411-04-deep-clone-util.ts](practice/extra-7411-04-deep-clone-util.ts) |
 | 2026-12-02 | 20:15 | 💻 Practical Code | Deep Clone Utility with Circular Reference Handling | [extra-0278-04-deep-clone-util.ts](practice/extra-0278-04-deep-clone-util.ts) |
 | 2026-12-04 | 00:50 | 📚 Notes | CSS Grid and Flexbox: 1D vs 2D Layout Differences | [extra-9077-07-css-flexbox-vs-grid.md](notes/extra-9077-07-css-flexbox-vs-grid.md) |
+| 2026-12-05 | 06:13 | 📚 Notes | Clean Code: SOLID and DRY Principles in Frontend Development | [extra-7227-09-clean-code-principles-frontend.md](notes/extra-7227-09-clean-code-principles-frontend.md) |
