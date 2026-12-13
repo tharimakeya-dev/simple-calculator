@@ -59,3 +59,4 @@ If the user has **not** pushed code to any repo that day, a new entry is automat
 | 2026-12-10 | 12:50 | 💻 Practical Code | useClickOutside Hook for Modals and Dropdowns | [extra-0442-09-use-click-outside.ts](practice/extra-0442-09-use-click-outside.ts) |
 | 2026-12-11 | 14:21 | 💻 Practical Code | useClickOutside Hook for Modals and Dropdowns | [extra-9330-09-use-click-outside.ts](practice/extra-9330-09-use-click-outside.ts) |
 | 2026-12-12 | 14:51 | 💻 Practical Code | useLocalStorage React Custom Hook with Cross-Tab Sync | [extra-5954-03-use-local-storage.ts](practice/extra-5954-03-use-local-storage.ts) |
+| 2026-12-13 | 12:40 | 📚 Notes | React Performance: useMemo, useCallback and React.memo | [extra-5109-05-react-performance-optimization.md](notes/extra-5109-05-react-performance-optimization.md) |
