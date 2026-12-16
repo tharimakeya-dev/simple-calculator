@@ -62,3 +62,4 @@ If the user has **not** pushed code to any repo that day, a new entry is automat
 | 2026-12-13 | 12:40 | 📚 Notes | React Performance: useMemo, useCallback and React.memo | [extra-5109-05-react-performance-optimization.md](notes/extra-5109-05-react-performance-optimization.md) |
 | 2026-12-14 | 13:08 | 📚 Notes | JavaScript Event Loop, Microtasks and Macrotasks | [extra-7120-01-javascript-event-loop.md](notes/extra-7120-01-javascript-event-loop.md) |
 | 2026-12-15 | 19:18 | 📚 Notes | Clean Code: SOLID and DRY Principles in Frontend Development | [extra-2748-09-clean-code-principles-frontend.md](notes/extra-2748-09-clean-code-principles-frontend.md) |
+| 2026-12-16 | 13:46 | 💻 Practical Code | Async Task Queue Processor with Concurrency Limit | [extra-8005-10-async-queue-pool.ts](practice/extra-8005-10-async-queue-pool.ts) |
