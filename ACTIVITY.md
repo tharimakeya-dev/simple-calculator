@@ -64,3 +64,4 @@ If the user has **not** pushed code to any repo that day, a new entry is automat
 | 2026-12-15 | 19:18 | 📚 Notes | Clean Code: SOLID and DRY Principles in Frontend Development | [extra-2748-09-clean-code-principles-frontend.md](notes/extra-2748-09-clean-code-principles-frontend.md) |
 | 2026-12-16 | 13:46 | 💻 Practical Code | Async Task Queue Processor with Concurrency Limit | [extra-8005-10-async-queue-pool.ts](practice/extra-8005-10-async-queue-pool.ts) |
 | 2026-12-17 | 05:30 | 📚 Notes | Clean Code: SOLID and DRY Principles in Frontend Development | [extra-9476-09-clean-code-principles-frontend.md](notes/extra-9476-09-clean-code-principles-frontend.md) |
+| 2026-12-18 | 03:22 | 📚 Notes | CSS Grid and Flexbox: 1D vs 2D Layout Differences | [extra-7080-07-css-flexbox-vs-grid.md](notes/extra-7080-07-css-flexbox-vs-grid.md) |
