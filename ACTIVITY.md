@@ -67,3 +67,4 @@ If the user has **not** pushed code to any repo that day, a new entry is automat
 | 2026-12-18 | 03:22 | 📚 Notes | CSS Grid and Flexbox: 1D vs 2D Layout Differences | [extra-7080-07-css-flexbox-vs-grid.md](notes/extra-7080-07-css-flexbox-vs-grid.md) |
 | 2026-12-19 | 03:18 | 💻 Practical Code | Custom Debounce and Throttle Implementation | [extra-3357-02-custom-debounce-throttle.ts](practice/extra-3357-02-custom-debounce-throttle.ts) |
 | 2026-12-20 | 02:35 | 📚 Notes | Browser Storage: localStorage, sessionStorage and Cookies | [extra-8476-08-browser-storage-comparison.md](notes/extra-8476-08-browser-storage-comparison.md) |
+| 2026-12-21 | 02:51 | 💻 Practical Code | useClickOutside Hook for Modals and Dropdowns | [extra-0678-09-use-click-outside.ts](practice/extra-0678-09-use-click-outside.ts) |
