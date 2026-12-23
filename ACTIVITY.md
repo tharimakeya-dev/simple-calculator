@@ -69,3 +69,4 @@ If the user has **not** pushed code to any repo that day, a new entry is automat
 | 2026-12-20 | 02:35 | 📚 Notes | Browser Storage: localStorage, sessionStorage and Cookies | [extra-8476-08-browser-storage-comparison.md](notes/extra-8476-08-browser-storage-comparison.md) |
 | 2026-12-21 | 02:51 | 💻 Practical Code | useClickOutside Hook for Modals and Dropdowns | [extra-0678-09-use-click-outside.ts](practice/extra-0678-09-use-click-outside.ts) |
 | 2026-12-22 | 05:57 | 💻 Practical Code | Array Transformation Utilities (groupBy, chunk, uniqueBy) | [extra-9445-01-array-transformation-utils.ts](practice/extra-9445-01-array-transformation-utils.ts) |
+| 2026-12-24 | 04:23 | 📚 Notes | JavaScript Event Loop, Microtasks and Macrotasks | [extra-1403-01-javascript-event-loop.md](notes/extra-1403-01-javascript-event-loop.md) |
