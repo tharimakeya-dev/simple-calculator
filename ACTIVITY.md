@@ -71,3 +71,4 @@ If the user has **not** pushed code to any repo that day, a new entry is automat
 | 2026-12-22 | 05:57 | 💻 Practical Code | Array Transformation Utilities (groupBy, chunk, uniqueBy) | [extra-9445-01-array-transformation-utils.ts](practice/extra-9445-01-array-transformation-utils.ts) |
 | 2026-12-24 | 04:23 | 📚 Notes | JavaScript Event Loop, Microtasks and Macrotasks | [extra-1403-01-javascript-event-loop.md](notes/extra-1403-01-javascript-event-loop.md) |
 | 2026-12-25 | 04:10 | 💻 Practical Code | Form Validation and Sanitization Rules | [extra-8437-06-form-validators.ts](practice/extra-8437-06-form-validators.ts) |
+| 2026-12-27 | 03:16 | 📚 Notes | Zustand vs Redux Toolkit: Why Is Zustand Becoming Popular? | [extra-7946-03-zustand-vs-redux-toolkit.md](notes/extra-7946-03-zustand-vs-redux-toolkit.md) |
