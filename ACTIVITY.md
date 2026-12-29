@@ -73,3 +73,4 @@ If the user has **not** pushed code to any repo that day, a new entry is automat
 | 2026-12-25 | 04:10 | 💻 Practical Code | Form Validation and Sanitization Rules | [extra-8437-06-form-validators.ts](practice/extra-8437-06-form-validators.ts) |
 | 2026-12-27 | 03:16 | 📚 Notes | Zustand vs Redux Toolkit: Why Is Zustand Becoming Popular? | [extra-7946-03-zustand-vs-redux-toolkit.md](notes/extra-7946-03-zustand-vs-redux-toolkit.md) |
 | 2026-12-28 | 03:34 | 💻 Practical Code | useDebounceValue Hook for Search Inputs | [extra-6293-07-use-debounce-value.ts](practice/extra-6293-07-use-debounce-value.ts) |
+| 2026-12-29 | 07:02 | 📚 Notes | React Performance: useMemo, useCallback and React.memo | [extra-7032-05-react-performance-optimization.md](notes/extra-7032-05-react-performance-optimization.md) |
