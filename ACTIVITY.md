@@ -76,3 +76,4 @@ If the user has **not** pushed code to any repo that day, a new entry is automat
 | 2026-12-29 | 07:02 | 📚 Notes | React Performance: useMemo, useCallback and React.memo | [extra-7032-05-react-performance-optimization.md](notes/extra-7032-05-react-performance-optimization.md) |
 | 2026-12-30 | 04:52 | 📚 Notes | React Performance: useMemo, useCallback and React.memo | [extra-2111-05-react-performance-optimization.md](notes/extra-2111-05-react-performance-optimization.md) |
 | 2026-12-31 | 04:53 | 📚 Notes | CSS Grid and Flexbox: 1D vs 2D Layout Differences | [extra-8646-07-css-flexbox-vs-grid.md](notes/extra-8646-07-css-flexbox-vs-grid.md) |
+| 2027-01-01 | 04:49 | 📚 Notes | JavaScript Closures and Scope | [extra-3326-04-javascript-closures.md](notes/extra-3326-04-javascript-closures.md) |
